@@ -12,4 +12,10 @@ fun main(){
     val arreglos= cls_ArreglosMutables()
     arreglos.Captura();
     arreglos.Imprimir()
+    arreglos.calcularPromedio()
+    arreglos.contarAprobadas()
+    arreglos.contarReprobadas()
+    arreglos.obtenerCalificacionMaxima()
+    arreglos.obtenerCalificacionMinima()
+
 }
